@@ -1,0 +1,24 @@
+/* Quote Panel — preferences styles (GTK4 / libadwaita) */
+
+.quote-panel-preview-bar {
+    background-color: @headerbar_bg_color;
+    color: @headerbar_fg_color;
+    border-radius: 12px;
+    border: 1px solid @borders;
+    min-height: 46px;
+    padding: 0 14px;
+}
+
+.quote-panel-preview-quote {
+    font-weight: 500;
+}
+
+.quote-panel-preview-muted {
+    opacity: 0.65;
+    font-size: 0.85em;
+}
+
+.quote-panel-preview-card {
+    padding: 18px;
+    border-radius: 12px;
+}

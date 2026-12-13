@@ -1,0 +1,86 @@
+name: Release extension
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag
+        required: true
+        default: v1.0.0
+      title:
+        description: Release title
+        required: true
+        default: Quote Panel
+      notes:
+        description: Extra release notes (optional)
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ inputs.tag }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            gnome-shell libglib2.0-bin zip
+
+      - name: Build the extension bundle
+        run: ./tools/build.sh
+
+      - name: Verify and checksum the bundle
+        run: |
+          ZIP="dist/quote-panel@sachu.github.io.shell-extension.zip"
+          test -f "$ZIP"
+          unzip -l "$ZIP"
+          # The bundle must carry the runtime metadata and compiled settings.
+          unzip -l "$ZIP" | grep -q 'metadata.json'
+          unzip -l "$ZIP" | grep -q 'schemas/org.gnome.shell.extensions.quote-panel.gschema.xml'
+          unzip -l "$ZIP" | grep -q 'data/default-quotes.json'
+          sha256sum "$ZIP" > dist/SHA256SUMS.txt
+          cat dist/SHA256SUMS.txt
+
+      - name: Attach the bundle to this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: quote-panel-bundle
+          path: |
+            dist/quote-panel@sachu.github.io.shell-extension.zip
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+
+      - name: Publish the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          TITLE: ${{ inputs.title }}
+          EXTRA_NOTES: ${{ inputs.notes }}
+        run: |
+          set -euo pipefail
+          ZIP="dist/quote-panel@sachu.github.io.shell-extension.zip"
+
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ZIP" dist/SHA256SUMS.txt \
+              --repo "$GITHUB_REPOSITORY" --clobber
+          elif [ -n "$EXTRA_NOTES" ]; then
+            gh release create "$TAG" "$ZIP" dist/SHA256SUMS.txt \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "$TITLE $TAG" \
+              --notes "$EXTRA_NOTES"
+          else
+            gh release create "$TAG" "$ZIP" dist/SHA256SUMS.txt \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "$TITLE $TAG" \
+              --generate-notes
+          fi

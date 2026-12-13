@@ -1,0 +1,9 @@
+{
+  "uuid": "quote-panel@sachu.github.io",
+  "name": "Quote Panel",
+  "description": "Show inspirational quotes, personal reminders and arbitrary custom text in the GNOME top panel.\n\nQuotes come from an editable JSON file, support multiple collections, random, sequential and daily rotation, and can be managed from a native libadwaita preferences window.",
+  "shell-version": ["50"],
+  "url": "https://github.com/sachuuuuuh/Qoutey",
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.quote-panel"
+}

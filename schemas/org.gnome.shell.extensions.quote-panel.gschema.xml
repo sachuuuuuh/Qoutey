@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.quote-panel"
+          path="/org/gnome/shell/extensions/quote-panel/">
+
+    <key name="enabled" type="b">
+      <default>true</default>
+      <summary>Show the quote in the panel</summary>
+      <description>
+        When disabled, the quote is hidden and a small symbolic icon remains in
+        the panel so the menu can still be used to turn it back on.
+      </description>
+    </key>
+
+    <key name="active-collection" type="s">
+      <default>'inspiration'</default>
+      <summary>Active quote collection</summary>
+      <description>
+        The id of the collection from quotes.json that is currently displayed.
+      </description>
+    </key>
+
+    <key name="rotation-mode" type="s">
+      <choices>
+        <choice value="random"/>
+        <choice value="sequential"/>
+        <choice value="daily"/>
+      </choices>
+      <default>'random'</default>
+      <summary>Quote rotation mode</summary>
+      <description>
+        random selects a random quote without immediately repeating the
+        previous one, sequential advances in file order, and daily keeps the
+        same quote for the whole local day.
+      </description>
+    </key>
+
+    <key name="rotation-interval" type="i">
+      <range min="30" max="3600"/>
+      <default>300</default>
+      <summary>Rotation interval in seconds</summary>
+      <description>
+        How often the quote changes in random and sequential modes. Daily mode
+        rotates at local midnight instead.
+      </description>
+    </key>
+
+    <key name="auto-rotate" type="b">
+      <default>true</default>
+      <summary>Automatically rotate quotes</summary>
+      <description>
+        When disabled, the quote only changes when Next Quote is selected.
+      </description>
+    </key>
+
+    <key name="position" type="s">
+      <choices>
+        <!-- The three original values remain valid for existing installs. -->
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+        <choice value="left-start"/>
+        <choice value="left-center"/>
+        <choice value="left-end"/>
+        <choice value="center-left"/>
+        <choice value="center-center"/>
+        <choice value="center-right"/>
+        <choice value="right-start"/>
+        <choice value="right-center"/>
+        <choice value="right-end"/>
+      </choices>
+      <default>'right'</default>
+      <summary>Panel position</summary>
+      <description>
+        Panel section and order among its items. left, center and right are
+        legacy aliases for left-end, center-left and right-start.
+      </description>
+    </key>
+
+    <key name="adaptive-width" type="b">
+      <default>true</default>
+      <summary>Use available panel space</summary>
+      <description>
+        Let long quotes use free space in the top panel, up to a balanced
+        maximum, instead of always limiting them to 420 pixels.
+      </description>
+    </key>
+
+    <key name="hover-preview" type="b">
+      <default>true</default>
+      <summary>Show full quotes on hover</summary>
+      <description>
+        When a quote is shortened, hovering over it opens a wrapped preview
+        card containing the full quote and author.
+      </description>
+    </key>
+
+    <key name="font-size" type="i">
+      <range min="8" max="24"/>
+      <default>11</default>
+      <summary>Panel font size in points</summary>
+      <description>Font size of the quote label in the top panel.</description>
+    </key>
+
+    <key name="show-author" type="b">
+      <default>true</default>
+      <summary>Show quote authors</summary>
+      <description>
+        Append the author to the quote when the quote has an author.
+      </description>
+    </key>
+
+  </schema>
+</schemalist>

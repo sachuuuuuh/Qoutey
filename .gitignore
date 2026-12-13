@@ -1,0 +1,10 @@
+# Build output
+dist/
+
+# Compiled schema produced by tools/build.sh and tests
+schemas/gschemas.compiled
+
+# Editor and OS noise
+*~
+*.swp
+.DS_Store

@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "inspiration",
+      "name": "Inspirational Quotes",
+      "description": "Wisdom and encouragement for the day ahead.",
+      "quotes": [
+        {
+          "text": "The future depends on what you do today.",
+          "author": "Mahatma Gandhi",
+          "category": "inspiration"
+        },
+        {
+          "text": "It always seems impossible until it is done.",
+          "author": "Nelson Mandela",
+          "category": "inspiration"
+        },
+        {
+          "text": "Start where you are. Use what you have. Do what you can.",
+          "author": "Arthur Ashe",
+          "category": "inspiration"
+        },
+        {
+          "text": "The best way out is always through.",
+          "author": "Robert Frost",
+          "category": "inspiration"
+        },
+        {
+          "text": "Simplicity is the ultimate sophistication.",
+          "author": "Leonardo da Vinci",
+          "category": "inspiration"
+        },
+        {
+          "text": "A journey of a thousand miles begins with a single step.",
+          "author": "Lao Tzu",
+          "category": "inspiration"
+        },
+        {
+          "text": "The secret of getting ahead is getting started.",
+          "author": "Mark Twain",
+          "category": "inspiration"
+        },
+        {
+          "text": "Whether you think you can or you think you cannot, you are right.",
+          "author": "Henry Ford",
+          "category": "inspiration"
+        },
+        {
+          "text": "What we think, we become.",
+          "author": "Buddha",
+          "category": "inspiration"
+        },
+        {
+          "text": "Podrán cortar todas las flores, pero no podrán detener la primavera.",
+          "author": "Pablo Neruda",
+          "category": "inspiration"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "name": "Focus and Craft",
+      "description": "Reminders for doing fewer things, better.",
+      "quotes": [
+        {
+          "text": "You can do anything, but not everything.",
+          "author": "David Allen",
+          "category": "focus"
+        },
+        {
+          "text": "Focus on being productive instead of busy.",
+          "author": "Tim Ferriss",
+          "category": "focus"
+        },
+        {
+          "text": "It is not enough to be busy. The question is: what are we busy about?",
+          "author": "Henry David Thoreau",
+          "category": "focus"
+        },
+        {
+          "text": "One thing at a time.",
+          "category": "focus"
+        },
+        {
+          "text": "Protect your attention. It is the raw material of your life.",
+          "category": "focus"
+        },
+        {
+          "text": "Make the next step small enough to take.",
+          "author": "Sachu",
+          "category": "focus"
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "name": "Personal Reminders",
+      "description": "Small daily promises to myself.",
+      "quotes": [
+        {
+          "text": "Finish the thing you started before beginning another.",
+          "author": "Sachu",
+          "category": "personal"
+        },
+        {
+          "text": "Move your body every day.",
+          "author": "Sachu",
+          "category": "personal"
+        },
+        {
+          "text": "Read for thirty minutes before bed.",
+          "author": "Sachu",
+          "category": "personal"
+        },
+        {
+          "text": "Write one honest paragraph today.",
+          "author": "Sachu",
+          "category": "personal"
+        },
+        {
+          "text": "Call someone you love; do not just text.",
+          "category": "personal"
+        },
+        {
+          "text": "Leave the desk better than you found it.",
+          "category": "personal"
+        },
+        {
+          "text": "Breathe in.\nBreathe out.\nBegin again.",
+          "author": "Sachu",
+          "category": "personal"
+        }
+      ]
+    },
+    {
+      "id": "perspective",
+      "name": "Stoic Perspective",
+      "description": "Older voices for turbulent days.",
+      "quotes": [
+        {
+          "text": "We suffer more often in imagination than in reality.",
+          "author": "Seneca",
+          "category": "perspective"
+        },
+        {
+          "text": "You have power over your mind, not outside events. Realize this, and you will find strength.",
+          "author": "Marcus Aurelius",
+          "category": "perspective"
+        },
+        {
+          "text": "Waste no more time arguing about what a good person should be. Be one.",
+          "author": "Marcus Aurelius",
+          "category": "perspective"
+        },
+        {
+          "text": "The impediment to action advances action. What stands in the way becomes the way.",
+          "author": "Marcus Aurelius",
+          "category": "perspective"
+        },
+        {
+          "text": "He who is brave is free.",
+          "author": "Seneca",
+          "category": "perspective"
+        },
+        {
+          "text": "No man is free who is not master of himself.",
+          "author": "Epictetus",
+          "category": "perspective"
+        }
+      ]
+    }
+  ]
+}

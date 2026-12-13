@@ -1,0 +1,49 @@
+/* Quote Panel — GNOME Shell styles */
+
+.quote-panel-label {
+    font-weight: 500;
+}
+
+.quote-panel-label.quote-panel-empty {
+    font-weight: normal;
+    opacity: 0.75;
+}
+
+.quote-panel-menu-quote {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.quote-panel-menu-quote-label {
+    font-style: italic;
+}
+
+.quote-panel-menu-status {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+.quote-panel-disabled-icon {
+    icon-size: 16px;
+}
+
+.quote-panel-hover-card {
+    background-color: rgba(28, 28, 32, 0.97);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    padding: 14px 18px;
+    spacing: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+}
+
+.quote-panel-hover-quote {
+    color: #ffffff;
+    font-size: 1.02em;
+}
+
+.quote-panel-hover-author {
+    color: rgba(255, 255, 255, 0.66);
+    font-size: 0.86em;
+    font-style: italic;
+    text-align: end;
+}
